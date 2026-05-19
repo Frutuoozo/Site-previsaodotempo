@@ -84,11 +84,45 @@ h2{
 	color: #ffffff;
 }
 
-.dev{
+.footer{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-top: 24px;
+	padding-top: 14px;
+	border-top: 1px solid #ffffff22;
+	gap: 10px;
+}
+
+.footer-autora,
+.footer-contribuinte{
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 4px;
+}
+
+.footer-contribuinte{
+	align-items: flex-end;
+}
+
+.footer span{
+	color: #aaaaaa;
+	font-size: 10px;
+	text-transform: uppercase;
+	letter-spacing: 1px;
+}
+
+.footer a{
 	color: #ffffff;
-	text-align: end;
-	padding-top: 20px;
+	font-size: 13px;
 	font-style: italic;
+	text-decoration: none;
+	transition: color 0.2s;
+}
+
+.footer a:hover{
+	color: #90caf9;
 }
 
 a{
